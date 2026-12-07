@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">1878 國光客運即時</string>
+    <string name="widget_name">1878 全路線即時現況</string>
+    <string name="widget_empty">點擊右上角「⟳」載入 1878 全路線即時資料</string>
+</resources>

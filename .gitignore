@@ -1,1 +1,9 @@
-﻿venv/
+venv/
+android-studio/
+__pycache__/
+*.py[cod]
+*.apk
+**/build/
+**/.gradle/
+**/.idea/
+**/local.properties

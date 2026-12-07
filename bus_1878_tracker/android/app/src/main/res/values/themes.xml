@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Bus1878Tracker" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#0EA5E9</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#0F172A</item>
+        <item name="android:navigationBarColor">#0F172A</item>
+    </style>
+</resources>
