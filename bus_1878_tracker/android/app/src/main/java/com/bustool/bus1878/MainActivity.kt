@@ -45,7 +45,7 @@ class MainActivity : AppCompatActivity() {
         binding.webView.apply {
             settings.javaScriptEnabled = true
             settings.domStorageEnabled = true
-            settings.geolocationEnabled = true
+            settings.setGeolocationEnabled(true)
             settings.cacheMode = WebSettings.LOAD_DEFAULT
             addJavascriptInterface(AndroidBusBridge(), "AndroidBusBridge")
 
